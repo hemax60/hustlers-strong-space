@@ -68,8 +68,8 @@ export default function About() {
               <div className="col-span-2 row-span-3 rounded-lg overflow-hidden shadow-elevated bg-gradient-red p-6 flex flex-col justify-between">
                 <span className="text-primary-foreground/80 text-xs font-semibold uppercase tracking-widest">Hustle Daily</span>
                 <div>
-                  <div className="font-display text-5xl sm:text-6xl font-bold text-primary-foreground leading-none">24/7</div>
-                  <div className="mt-1 text-primary-foreground/90 text-sm uppercase tracking-wide">Commitment</div>
+                  <div className="font-display text-2xl sm:text-6xl font-bold text-primary-foreground leading-none">7 DAYS</div>
+                  <div className="mt-1 text-primary-foreground/90 text-sm uppercase tracking-wide">A WEEK</div>
                 </div>
               </div>
               <div className="col-span-3 row-span-2 rounded-lg overflow-hidden shadow-elevated">
