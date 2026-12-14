@@ -13,40 +13,40 @@ import { SITE } from "@/lib/site-config";
 
 const memberReviews = [
   {
-    name: "Isha Patel",
-    stars: 5,
-    excerpt: true,
-    quote: "Honestly, this is one of the best and most supportive gyms I’ve been to. ❤️\nThe owner and manager are extremely supportive and understanding. I had to raise a complaint only once, and the manager sir immediately took action, understood my problem properly, made me feel comfortable, and supported me throughout. That really made me feel safe and heard.",
-  },
-  {
-    name: "Femina Saamudree",
+    name: "Mr Patel",
     stars: 5,
     excerpt: false,
-    quote: "Well maintained, well equipped , helpful trainers, friendly staff , that’s what comes to my mind when it comes to hustlers.\nThey also provide service of taking steam which is plus point. Gym is also open on Sundays for few hours in morning and evening with trainer.\nAs a woman who loves to do workout I can say that I am satisfied with the services of the gym.",
+    quote: "Joined Hustler Gym a year ago and really happy with my decision. Gym is clean, machines are well maintained and not too crowded. Trainers are supportive and always correct your form. Good atmosphere for both beginners and advanced lifters. Value for money. Definitely recommend",
   },
   {
-    name: "Kush Patel",
+    name: "Harshad Patel",
     stars: 5,
     excerpt: false,
-    quote: "I have been training in Hustler’s Fitness for a while and it is been a amazing experience for me. The facilities provided by this gym is so good. And the most important thing in the gym is friendly, genuine, and helpful staff. Everyone is very communicative, supportive, and welcoming. Overall, a positive and comfortable environment for the people who want to workout.",
+    quote: "One of the best places to start your fitness journey!Excellent facilities, professional trainers, and a motivating environment. Really happy with the overall experience.",
   },
   {
-    name: "PANKAJ PATEL",
+    name: "Jaymin Patel",
     stars: 5,
     excerpt: false,
-    quote: "Absolutely loved my experience at Hustlers Health & Fitness..The professionalism, positive environment and team coordination are truly impressive. Everyone is respectful, supportive and welcoming…it genuinely feels like a family. One of the best fitness experiences I’ve had. Highly recommended!",
+    quote: "Best gym in Adajan area! Good equipment, clean washroom, and friendly staff. Timings are also very flexible - 6 AM to 11 PM. Highly recommended!",
   },
   {
-    name: "589_merchent Vishakha",
+    name: "Preyas Patel",
     stars: 5,
     excerpt: false,
-    quote: "My friend and i have been working out at hustlers for the last 1year amd we’ve had a really great experience.we enjoyed our first year so much that we’re renewing for the second year too.❤️💪🏻\nHighly recommend!",
+    quote: "Best gym, the price is justified for the quality of gym in here.",
   },
   {
-    name: "Dipak Amrani",
-    stars: 4,
+    name: "Dhaval Patel",
+    stars: 5,
     excerpt: false,
-    quote: "One of the best gym in the surat, Good staff and trainers.",
+    quote: "I joinedthisgymon my friend's reference and it turnedouttobeareallygooddecisio.I'm happywithmychoice. 👍",
+  },
+  {
+    name: "Saloni Rawal",
+    stars: 5,
+    excerpt: false,
+    quote: "Nice ambience",
   },
 ];
 
