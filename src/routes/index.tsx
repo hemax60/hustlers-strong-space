@@ -182,7 +182,7 @@ function Index() {
             <h2 id="member-reviews-heading" className="font-display text-4xl sm:text-5xl font-bold uppercase text-balance">
               What Our Members Say
             </h2>
-            <p className="mt-5 text-xl sm:text-2xl font-semibold text-primary">4.9/5 on Google · 736 reviews</p>
+            <p className="mt-5 text-xl sm:text-2xl font-semibold text-primary">4.9/5 on Google · 739 reviews</p>
             <p className="mt-2 text-sm text-muted-foreground">Reviews from Google · Selected reviews, not live-updated</p>
           </div>
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
